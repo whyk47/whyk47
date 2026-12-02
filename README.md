@@ -19,13 +19,6 @@ code does and state what it does not do.
 
 ## Featured projects
 
-<p>
-  <a href="https://github.com/whyk47/D-Fence"><img src="https://img.shields.io/github/stars/whyk47/D-Fence?style=flat-square&logo=github&label=D-Fence" alt="D-Fence on GitHub"></a>
-  <a href="https://github.com/whyk47/deckwright"><img src="https://img.shields.io/github/stars/whyk47/deckwright?style=flat-square&logo=github&label=deckwright" alt="deckwright on GitHub"></a>
-  <a href="https://github.com/whyk47/corpus-synthesis"><img src="https://img.shields.io/github/stars/whyk47/corpus-synthesis?style=flat-square&logo=github&label=corpus-synthesis" alt="corpus-synthesis on GitHub"></a>
-  <a href="https://github.com/whyk47/timetable_planner"><img src="https://img.shields.io/github/stars/whyk47/timetable_planner?style=flat-square&logo=github&label=timetable_planner" alt="timetable_planner on GitHub"></a>
-</p>
-
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [D-Fence](https://github.com/whyk47/D-Fence) | Ranks dengue and pest risk in Singapore and plans verified crew dispatch routes. SC2006 team project. | TypeScript, React, Express, PostGIS |
@@ -41,11 +34,7 @@ code does and state what it does not do.
 
 **Practice:** automated tests, CI with GitHub Actions, written design notes.
 
-## Activity
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/chowyenkit?ext=contest" width="480" alt="LeetCode stats">
-</p>
+## Contribution graph
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whyk47/whyk47/refs/heads/output/github-snake-dark.svg">
