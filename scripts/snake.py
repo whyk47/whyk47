@@ -15,6 +15,8 @@ CELL, GAP, PAD = 11, 3, 12
 STEP = 0.06  # seconds per move
 PAUSE = 2.5  # seconds held at the end before the loop restarts
 MAX_LEN = 60
+START_LEN = 3
+GROW_EVERY = 4  # the snake gains one segment per this many cells eaten
 
 THEMES = {
     "light": {
@@ -74,10 +76,12 @@ def path_cells(weeks):
 
 def lengths(cells):
     """Snake length after each step: starts at 1, +1 per eaten cell, capped."""
-    out, n = [], 1
+    out, n, eaten = [], START_LEN, 0
     for _, _, lvl in cells:
         if lvl:
-            n = min(n + 1, MAX_LEN)
+            eaten += 1
+            if eaten % GROW_EVERY == 0:
+                n = min(n + 1, MAX_LEN)
         out.append(n)
     return out
 
