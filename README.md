@@ -19,16 +19,12 @@ code does and state what it does not do.
 
 ## Featured projects
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/whyk47/D-Fence"><img src="https://github-readme-stats.vercel.app/api/pin/?username=whyk47&repo=D-Fence&theme=dark&hide_border=true" alt="D-Fence repository card"></a></td>
-    <td width="50%"><a href="https://github.com/whyk47/deckwright"><img src="https://github-readme-stats.vercel.app/api/pin/?username=whyk47&repo=deckwright&theme=dark&hide_border=true" alt="deckwright repository card"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/whyk47/corpus-synthesis"><img src="https://github-readme-stats.vercel.app/api/pin/?username=whyk47&repo=corpus-synthesis&theme=dark&hide_border=true" alt="corpus-synthesis repository card"></a></td>
-    <td width="50%"><a href="https://github.com/whyk47/timetable_planner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=whyk47&repo=timetable_planner&theme=dark&hide_border=true" alt="timetable_planner repository card"></a></td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/whyk47/D-Fence"><img src="https://img.shields.io/github/stars/whyk47/D-Fence?style=flat-square&logo=github&label=D-Fence" alt="D-Fence on GitHub"></a>
+  <a href="https://github.com/whyk47/deckwright"><img src="https://img.shields.io/github/stars/whyk47/deckwright?style=flat-square&logo=github&label=deckwright" alt="deckwright on GitHub"></a>
+  <a href="https://github.com/whyk47/corpus-synthesis"><img src="https://img.shields.io/github/stars/whyk47/corpus-synthesis?style=flat-square&logo=github&label=corpus-synthesis" alt="corpus-synthesis on GitHub"></a>
+  <a href="https://github.com/whyk47/timetable_planner"><img src="https://img.shields.io/github/stars/whyk47/timetable_planner?style=flat-square&logo=github&label=timetable_planner" alt="timetable_planner on GitHub"></a>
+</p>
 
 | Project | What it does | Stack |
 | --- | --- | --- |
@@ -48,16 +44,11 @@ code does and state what it does not do.
 ## Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=whyk47&show_icons=true&theme=dark&hide_border=true" height="150" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=whyk47&theme=dark&hide_border=true&layout=compact" height="150" alt="Top languages">
-</p>
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/chowyenkit?ext=contest&theme=dark" alt="LeetCode stats">
+  <img src="https://leetcard.jacoblin.cool/chowyenkit?ext=contest" width="480" alt="LeetCode stats">
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whyk47/whyk47/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/whyk47/whyk47/output/github-snake.svg">
-  <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/whyk47/whyk47/output/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whyk47/whyk47/refs/heads/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/whyk47/whyk47/refs/heads/output/github-snake.svg">
+  <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/whyk47/whyk47/refs/heads/output/github-snake.svg">
 </picture>
