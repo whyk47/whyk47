@@ -34,7 +34,13 @@ code does and state what it does not do.
 
 **Practice:** automated tests, CI with GitHub Actions, written design notes.
 
-## Contribution graph
+## Activity
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/chowyenkit?ext=contest" alt="LeetCode stats">
+</p>
+
+<p align="center"><sub>Contribution graph: the snake grows as it eats, and stays inside the grid.</sub></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whyk47/whyk47/refs/heads/output/github-snake-dark.svg">
