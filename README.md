@@ -13,9 +13,9 @@
   <a href="https://www.instagram.com/chowyenkit/"><img src="https://img.shields.io/badge/-Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
-I am a software developer and NTU student. I build tools that turn messy inputs into checked,
-usable output, such as documents, public data and timetables. I write tests, document what the
-code does and state what it does not do.
+I enjoy building fun and usable projects that make life easier. Most start as a small
+annoyance I wanted gone, like clashing timetables or slow deck edits. If something here helps you
+or gives you an idea, I would love to hear about it.
 
 ## Featured projects
 
@@ -32,15 +32,11 @@ code does and state what it does not do.
   <img src="https://skillicons.dev/icons?i=python,ts,react,nodejs,express,postgres,django,selenium,git,github,vscode" alt="Python, TypeScript, React, Node.js, Express, PostgreSQL, Django, Selenium, Git, GitHub, VS Code">
 </p>
 
-**Practice:** automated tests, CI with GitHub Actions, written design notes.
-
 ## Activity
 
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/chowyenkit?ext=contest" alt="LeetCode stats">
 </p>
-
-<p align="center"><sub>Contribution graph: the snake grows as it eats, and stays inside the grid.</sub></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whyk47/whyk47/refs/heads/output/github-snake-dark.svg">
