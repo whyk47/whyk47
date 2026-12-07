@@ -22,6 +22,7 @@ or gives you an idea, I would love to hear about it.
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [D-Fence](https://github.com/whyk47/D-Fence) | Ranks dengue and pest risk in Singapore and plans verified crew dispatch routes. SC2006 team project. | TypeScript, React, Express, PostGIS |
+| [c22-contrarian-strategy](https://github.com/whyk47/c22-contrarian-strategy) | Tests whether fading prop-challenge trader behaviour pays, with out-of-sample and multiple-testing controls. NTU veNTUre x C22. | Python, Jupyter |
 | [deckwright](https://github.com/whyk47/deckwright) | Turns a Markdown outline into an editable PowerPoint deck. Automates comment-driven co-authoring in Word, PowerPoint and Excel. | Python, python-pptx |
 | [corpus-synthesis](https://github.com/whyk47/corpus-synthesis) | Research prototype that builds a knowledge graph from case-study text to explore claims and contradictions. | Python, SQLite, NetworkX |
 | [timetable_planner](https://github.com/whyk47/timetable_planner) | Searches NTU course index combinations for clash-free timetables, using pruning and parallel workers, with a Tkinter UI. | Python, Tkinter, Selenium |
